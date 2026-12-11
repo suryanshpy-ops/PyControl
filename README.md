@@ -36,7 +36,8 @@ Windows, Linux and macOS. No root, Pycontrol account or cloud service required.<
 
 <p align="center">
   <a href="https://ersinkoc.github.io/Pycontrol/"><b>Try the live demo</b></a> ·
-  <a href="https://github.com/ersinkoc/Pycontrol/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/ersinkoc/Pycontrol/releases/latest"><b>Download</b></a> ·                    #suryanshsingh
+  
   <a href="#quick-start"><b>Quick start</b></a>
 </p>
 
